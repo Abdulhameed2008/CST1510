@@ -1,0 +1,5 @@
+srv-001  ,used=87,total=100
+  srv-002,   used=40,total=100
+Srv-001,used=99,total=100
+sRv-001,  used=92,total=100
+SRV-001,used=120   ,total=100
